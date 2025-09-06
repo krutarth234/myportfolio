@@ -49,36 +49,44 @@ const AppShowcase = () => {
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
+              <a href="https://krutarth234.itch.io/octocross" target="_blank" rel="noopener noreferrer">
+                <img src="/images/OctoCross.png" alt="OctoCross The Game"   className="transition-transform duration-500 transform hover:scale-105"/>
+              </a>
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                OctoCross
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+                A Game built using Unity3d and Motion Capture Technology.
               </p>
             </div>
           </div>
 
           <div className="project-list-wrapper overflow-hidden">
             <div className="project" ref={libraryRef}>
-              <div className="image-wrapper bg-[#FFEFDB]">
-                <img
-                  src="/images/project2.png"
-                  alt="Library Management Platform"
-                />
+              <div className="">
+                <a href="https://krutarth234.itch.io/pinball" target="_blank" rel="noopener noreferrer">
+                  <img src="/images/pinball.png" alt="Pinball Machine Game" className="transition-transform duration-500 transform hover:scale-105"/>
+                </a>
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>Pinball Game</h2>
+              <p className="text-white-50 md:text-xl">
+                Old Casino Pinball Machine Game, built using Unity3D.
+              </p>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
-              <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
+              <div className=" ">
+                <a href="https://krutarth234.itch.io/first-game" target="_blank" rel="noopener noreferrer">
+                  <img src="/images/space.png" alt="SpaceShip Battles" className="transition-transform duration-500 transform hover:scale-105"/>
+                </a>
+                
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>Spaceship Battles</h2>
+              <p className="text-white-50 md:text-xl">
+                First Game of my life, built using Unity2D.
+              </p>
             </div>
           </div>
         </div>

@@ -24,10 +24,10 @@ const Contact = () => {
 
     try {
       await emailjs.sendForm(
-        import.meta.env.VITE_APP_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID,
+        'service_kcvrnfo',
+        'template_3wdawsc',
         formRef.current,
-        import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
+        '4KsMJqZg64IlfDQ0r'
       );
 
       // Reset form and stop loading
