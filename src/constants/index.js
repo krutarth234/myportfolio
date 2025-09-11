@@ -209,7 +209,7 @@ const testimonials = [
       "Cheering ever since he created his first game, Krutarth has progressed into a skilled game developer and his dedication to learning and improving his craft is truly commendable.",   
     imgPath: "/images/malhxr1.png",
   },
-  /*
+  
   {
     name: "Aniket Pithadia",
     mentions: "@aniketpithadia",
@@ -217,15 +217,15 @@ const testimonials = [
       "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
     imgPath: "/images/aniket.png",
   },
-  */
-  {
-    name: "Alex Richards",
-    mentions: "@alexrichards",
-    review:
-      "Krutarth is my student, and I have seen him grow from a beginner into a proficient game developer. He has shown great dedication to learning my subject and consistently excels in my classes.",
-    imgPath: "/images/alexrichard2.png",
+  
+  // {
+  //   name: "Alex Richards",
+  //   mentions: "@alexrichards",
+  //   review:
+  //     "Krutarth is my student, and I have seen him grow from a beginner into a proficient game developer. He has shown great dedication to learning my subject and consistently excels in my classes.",
+  //   imgPath: "/images/alexrichard2.png",
     
-  },
+  // },
   /*
   {
     name: "Deep Kansagra",
