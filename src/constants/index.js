@@ -214,7 +214,7 @@ const testimonials = [
     name: "Aniket Pithadia",
     mentions: "@aniketpithadia",
     review:
-      "Adrian was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
+      "Krutarth was a pleasure to work with. Together we developed a game that was not only fun but also technically impressive.",
     imgPath: "/images/aniket.png",
   },
   
