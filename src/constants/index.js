@@ -256,7 +256,7 @@ const socialImgs = [
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
-    link: "https://www.linkedin.com/in/krutarth-trivedi-3d/",
+    link: "https://www.linkedin.com/in/krutarthtrivedi/",
   },
 ];
 
