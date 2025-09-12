@@ -162,7 +162,7 @@ const expCards = [
     date: "January 2025 - April 2025",
     responsibilities: [
       "Designed the main bridge layout and goal positions for the objects.",
-      "Implemented camera to track motion in Unity3D engine.",
+      "Utilized Motion tracking technology with the Lead Programmer.",
       "Collaborated closely with game designers and artists to achieve desired result in the whole development cycle.",
       "Intergrated sound effects and background music systems in the game.",
     ],
