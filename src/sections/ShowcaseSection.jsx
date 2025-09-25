@@ -49,7 +49,7 @@ const AppShowcase = () => {
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper">
-              <a href="https://krutarth234.itch.io/octocross" target="_blank" rel="noopener noreferrer">
+              <a href="https://broken-bridge-studio.itch.io/octo-cross" target="_blank" rel="noopener noreferrer">
                 <img src="/images/OctoCross.png" alt="OctoCross The Game"   className="transition-transform duration-500 transform hover:scale-105"/>
               </a>
             </div>
